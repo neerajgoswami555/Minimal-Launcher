@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Minimal Launcher</string>
+    <string name="home_hint">Swipe up for all apps.\nLong-press an app to add it here.</string>
+    <string name="set_default">Set as default launcher</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="add_to_home">Add to home</string>
+    <string name="remove_from_home">Remove from home</string>
+    <string name="app_info">App info</string>
+    <string name="home_full">Home holds up to %1$d apps</string>
+    <string name="cannot_open">Can\'t open this app</string>
+</resources>
